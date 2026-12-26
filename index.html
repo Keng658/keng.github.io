@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АптекаМаркет — маркетплейс лекарств в России</title>
+  <meta name="description" content="АптекаМаркет — удобный сервис для заботы о здоровье. Заказывайте лекарства и витамины из лицензированных аптек с доставкой от 1 часа.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%2300843c'/%3E%3Cpath d='M20.5 11h7v9.5H37v7h-9.5V37h-7v-9.5H11v-7h9.5Z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home" class="has-bottom-nav">
+<div id="site-top"></div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <span class="hero-chip">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.4 2.9 7.6 7 9.5 4.1-1.9 7-5.1 7-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg>
+            Маркетплейс лекарств в России
+          </span>
+          <h1>Здоровье ближе,<br>чем кажется!</h1>
+          <p class="hero-sub">Скидки до −50% на популярные товары. Заказывайте лекарства и витамины из проверенных аптек — с быстрой доставкой от 1 часа.</p>
+          <div class="hero-actions">
+            <a class="btn btn-white btn-lg" href="catalog.html">Перейти в каталог <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a>
+            <a class="btn btn-hero-ghost btn-lg" href="#popular">Популярные товары</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><b>3 850</b><span>аптек-партнёров</span></div>
+            <div class="hero-stat"><b>2,6 млн</b><span>покупателей</span></div>
+            <div class="hero-stat"><b>4.9 из 5</b><span>средний рейтинг</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-blob"></div>
+          <div class="hero-blob b2"></div>
+          <div class="float-card fc-1">
+            <span class="fc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.4 2.9 7.6 7 9.5 4.1-1.9 7-5.1 7-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg></span>
+            <span>Аптека проверена<small>лицензия подтверждена</small></span>
+          </div>
+          <div class="float-card fc-2">
+            <span class="fc-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h10.5v9.5H2.5z"/><path d="M13 10h3.6l3 3v3H13z"/><circle cx="6.2" cy="17.6" r="1.7"/><circle cx="16.6" cy="17.6" r="1.7"/></svg></span>
+            <span>Доставка от 1 часа<small>по всей России</small></span>
+          </div>
+
+          <!-- Декоративный макет приложения -->
+          <div class="phone" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="ph-status"><span>9:41</span><span class="ph-signal"><i></i><i></i><i></i></span></div>
+              <div class="ph-logo"><svg class="logo-mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="#0c9a4a"/><rect x="4" y="4" width="40" height="40" rx="11" fill="#00843c"/><path d="M20.5 11h7v9.5H37v7h-9.5V37h-7v-9.5H11v-7h9.5Z" fill="#fff"/></svg><span style="color:#10231a">Аптека</span><span>Маркет</span></div>
+              <div class="ph-loc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6.5-5.7 6.5-11a6.5 6.5 0 1 0-13 0c0 5.3 6.5 11 6.5 11Z"/></svg> Москва</div>
+              <div class="ph-search"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg> Найти лекарства и товары…</div>
+              <div class="ph-banner">
+                <b>Здоровье ближе, чем кажется!</b>
+                <small>Скидки до −50%</small>
+                <span class="ph-go">Перейти <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></span>
+                <span class="ph-pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.2" y="8" width="19.6" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9.2 9.2 14.8 14.8"/></svg></span>
+              </div>
+              <div class="ph-sec">Популярные товары <span>Все →</span></div>
+              <div class="ph-grid">
+                <div class="ph-prod">
+                  <div class="ph-prod-img a"><i></i></div>
+                  <b>Парацетамол</b><small>500 мг, 20 таблеток</small>
+                  <div class="ph-price">от 69 ₽ <i><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2.2l2.3 11.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 8H6.1"/></svg></i></div>
+                </div>
+                <div class="ph-prod">
+                  <div class="ph-prod-img b"><i></i></div>
+                  <b>Витамин D3</b><small>2000 МЕ, 60 капсул</small>
+                  <div class="ph-price">от 299 ₽ <i><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2.2l2.3 11.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 8H6.1"/></svg></i></div>
+                </div>
+              </div>
+              <div class="ph-nav">
+                <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-7.5L21 11"/><path d="M5.5 9.5V20h13V9.5"/></svg>Главная</span>
+                <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Каталог</span>
+                <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2.2l2.3 11.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 8H6.1"/></svg>Корзина</span>
+                <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S4.8 16 4.8 10.2A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.2 2.8c0 5.8-7.2 10.1-7.2 10.1Z"/></svg>Избранное</span>
+                <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>Профиль</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Преимущества -->
+      <div class="adv-strip card">
+        <div class="adv">
+          <span class="adv-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.4 2.9 7.6 7 9.5 4.1-1.9 7-5.1 7-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg></span>
+          <div><b>Только лицензированные аптеки</b><small>проверяем каждую лицензию</small></div>
+        </div>
+        <div class="adv">
+          <span class="adv-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
+          <div><b>Выгодные цены</b><small>скидки до −50% каждый день</small></div>
+        </div>
+        <div class="adv">
+          <span class="adv-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h10.5v9.5H2.5z"/><path d="M13 10h3.6l3 3v3H13z"/><circle cx="6.2" cy="17.6" r="1.7"/><circle cx="16.6" cy="17.6" r="1.7"/></svg></span>
+          <div><b>Быстрая доставка</b><small>от 1 часа до двери</small></div>
+        </div>
+        <div class="adv">
+          <span class="adv-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6.5-5.7 6.5-11a6.5 6.5 0 1 0-13 0c0 5.3 6.5 11 6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
+          <div><b>Доставка по всей России</b><small>3 850 аптек в 1 200 городах</small></div>
+        </div>
+        <div class="adv">
+          <span class="adv-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="2"/><rect x="17" y="13" width="4" height="6" rx="2"/><path d="M19 19a3 3 0 0 1-3 3h-3"/></svg></span>
+          <div><b>Поддержка 24/7</b><small>фармацевты и операторы на связи</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Категории -->
+  <section class="section section-tight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Категории товаров</h2>
+          <p class="section-sub">Всё для здоровья в одном месте — от обезболивающих до витаминов</p>
+        </div>
+        <a class="link-more" href="catalog.html">Весь каталог <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="cats-row" id="catsRow"></div>
+    </div>
+  </section>
+
+  <!-- Популярные товары -->
+  <section class="section" id="popular">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Популярные товары</h2>
+          <p class="section-sub">Выбор покупателей АптекаМаркет на этой неделе</p>
+        </div>
+        <a class="link-more" href="catalog.html">Все товары <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="acc-tabs" id="homeTabs" role="tablist">
+        <button class="chip active" type="button" data-tab="all">Все товары</button>
+        <button class="chip" type="button" data-tab="hit">Хиты продаж</button>
+        <button class="chip" type="button" data-tab="sale">Со скидкой</button>
+        <button class="chip" type="button" data-tab="vit">Витамины</button>
+      </div>
+      <div class="p-grid" id="homeGrid"></div>
+    </div>
+  </section>
+
+  <!-- Акции -->
+  <section class="section" id="promos">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Акции и предложения</h2>
+          <p class="section-sub">Специальные предложения от аптек-партнёров</p>
+        </div>
+      </div>
+      <div class="promo-grid" id="homePromos"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h3>АптекаМаркет — здоровье становится доступнее!</h3>
+          <p>Тысячи лекарств и товаров для здоровья из лицензированных аптек. А для партнёров и администраторов платформы — личный кабинет аптеки и панель управления.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-white btn-lg" href="pharmacy.html">Кабинет аптеки</a>
+          <a class="btn btn-hero-ghost btn-lg" href="admin.html">Админ-панель</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-bottom"></div>
+
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

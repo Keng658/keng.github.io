@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Личный кабинет — АптекаМаркет</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%2300843c'/%3E%3Cpath d='M20.5 11h7v9.5H37v7h-9.5V37h-7v-9.5H11v-7h9.5Z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="account" class="has-bottom-nav">
+<div id="site-top"></div>
+
+<main class="page-wrap">
+  <div class="container">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      <b>Личный кабинет</b>
+    </nav>
+    <div class="page-head">
+      <div>
+        <h1 class="page-title">Личный кабинет</h1>
+        <p class="page-sub">Профиль, история заказов и обращения в поддержку</p>
+      </div>
+    </div>
+    <div class="acc-tabs" id="accTabs">
+      <a class="chip" href="#profile" data-acc="profile">Профиль</a>
+      <a class="chip" href="#orders" data-acc="orders">Мои заказы</a>
+      <a class="chip" href="#support" data-acc="support">Обращения в поддержку</a>
+    </div>
+    <div id="accContent"></div>
+  </div>
+</main>
+
+<div id="site-bottom"></div>
+
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог товаров — АптекаМаркет</title>
+  <meta name="description" content="Каталог лекарств и товаров для здоровья: поиск, фильтры по категориям и цене, сортировка.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%2300843c'/%3E%3Cpath d='M20.5 11h7v9.5H37v7h-9.5V37h-7v-9.5H11v-7h9.5Z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="catalog" class="has-bottom-nav">
+<div id="site-top"></div>
+
+<main class="page-wrap">
+  <div class="container">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      <b>Каталог</b>
+    </nav>
+
+    <div class="page-head">
+      <div>
+        <h1 class="page-title">Каталог товаров</h1>
+        <p class="page-sub">Лекарства, витамины и товары для здоровья из лицензированных аптек</p>
+      </div>
+    </div>
+
+    <div class="catalog-layout">
+      <aside class="filters card card-pad" id="filters" aria-label="Фильтры каталога"></aside>
+      <section class="catalog-main">
+        <div class="catalog-toolbar">
+          <button class="btn btn-outline filters-toggle" id="filtersToggle" type="button">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+            Фильтры
+          </button>
+          <span class="catalog-count" id="catCount"></span>
+          <select class="select" id="catSort" aria-label="Сортировка" style="max-width:240px">
+            <option value="popular">По популярности</option>
+            <option value="rating">По рейтингу</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+            <option value="discount">По размеру скидки</option>
+          </select>
+        </div>
+        <div class="active-filters" id="activeFilters"></div>
+        <div class="p-grid" id="catalogGrid"></div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<div id="site-bottom"></div>
+
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>
